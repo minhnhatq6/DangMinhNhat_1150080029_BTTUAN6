@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DangMinhNhat_1150080029_BTTUAN6_Thuchanh1/1.0.0": {
+        "runtime": {
+          "DangMinhNhat_1150080029_BTTUAN6_Thuchanh1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DangMinhNhat_1150080029_BTTUAN6_Thuchanh1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
